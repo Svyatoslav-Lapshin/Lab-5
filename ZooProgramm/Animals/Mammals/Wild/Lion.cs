@@ -15,14 +15,12 @@ namespace ZooProgramm.Animals.Mammals.Wild
         public bool IsHunting { get; set; }
         public string Color { get; set; }
       
-        public Lion(string name, double weight, string habitat,  string diet, string huntingStyle, bool isHunting, string color) : base(name, weight, habitat,  diet, huntingStyle)
+        public Lion(string name, double weight, string habitat,  string diet, string huntingStyle, bool isHunting, string color) 
+            : base(name, weight, habitat,  diet, huntingStyle)
         {
             IsHunting = isHunting;
             Color = color;
-        }
-
-       
-
+        }    
 
         public void Hunt()
         {

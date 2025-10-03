@@ -12,7 +12,7 @@ namespace ZooProgramm.Animals.Reptiles
         public WildReptile(string name, double weight, string habitat,  bool isVenomous, bool ifCanSwim) : base(name, weight, habitat,  isVenomous)
         {
 
-            IfCanSwim = ifCanSwim;
+            IfCanSwim = ifCanSwim; 
         }
 
         public void ShowIfCanSwim()

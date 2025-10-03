@@ -12,11 +12,15 @@ using ZooProgramm.Animals.Reptiles.Domestic;
 
 namespace ZooProgramm
 {
+
+    //NET25
+    //Svyatoslav Lapshin 
     internal class Program
     {
         static void Main(string[] args)
         {
 
+            //An array with all animals 
 
             Animal[] animals = new Animal[]
             {
@@ -34,7 +38,7 @@ namespace ZooProgramm
 
             };
 
-
+            //With foreach write information about them.
             foreach (var animal in animals)
             {
                 animal.Infomation();
@@ -42,6 +46,7 @@ namespace ZooProgramm
                 Console.WriteLine("-----------------------");
             }
 
+            
 
         }
     }

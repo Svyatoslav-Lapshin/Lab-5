@@ -10,7 +10,8 @@ namespace ZooProgramm.PLants.Berries
     internal class Raspberry : Plant
     {
         public double Price { get; set; }
-        public Raspberry(string name, string planType, bool isVenomous, bool canEat, double price) : base(name, planType, isVenomous, canEat)
+        public Raspberry(string name, string planType, bool isVenomous, bool canEat, double price) 
+            : base(name, planType, isVenomous, canEat)
         {
             Price = price;
            

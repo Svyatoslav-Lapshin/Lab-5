@@ -16,8 +16,8 @@ namespace ZooProgramm.Animals.Mammals
         public Human(string name, double weight, string habitat,  string diet, bool? isRunning=null)
             : base(name, weight, habitat, diet)
         {
-            IsRunning =isRunning ?? (random.Next(0, 2) == 0);
-            Age= random.Next(1, 101); //Will get randomly default age between 1-100. 
+            IsRunning =isRunning ?? (random.Next(0, 2) == 0);//This looks if user writes true or false, otherwise generate random value. (Did it for my self to test new things)
+            Age = random.Next(1, 101); //Will get randomly default age between 1-100. 
         
         }
 
